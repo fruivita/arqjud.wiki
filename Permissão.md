@@ -6,8 +6,6 @@
 
    1. [Permissões](#permissões)
    2. [Permissão individual](#permissão-individual)
-   3. [Visualizar permissão](#visualizar-permissão)
-   4. [Editar permissão](#editar-permissão)
 
 ## Notas iniciais
 
@@ -109,7 +107,7 @@ As permissões existentes são as seguintes, agrupadas pela funcionalidade em n�
 
 ⚓ Menu: Administração > Permissões
 
-✅ **Permissão necessária**: Permissao: Visualizar todas
+👮 **Permissão necessária**: Permissão: Visualizar todas
 
 Nesta página são listadas todas as permissões, de forma paginada, presentes na aplicação.
 
@@ -128,7 +126,7 @@ Por fim, caso o usuário possua permissão para visualizar ou atualizar uma perm
 
 ⚓ Menu: Administração > Permissões > Permissão
 
-✅ **Permissão necessária**: Permissao: Visualizar ou atualizar
+👮 **Permissão necessária**: Permissão: Visualizar ou atualizar
 
 Nesta página pode-se visualizar, com maior nível de detalhes, uma permissão individualmente, bem como a quais perfis ela está vinculada.
 
