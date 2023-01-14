@@ -49,9 +49,9 @@ Nela é possível:
 
 Caso o usuário possua permissão para visualizar ou atualizar um perfil, será possível detalhar o perfil escolhido.
 
-Se possuir permissão, para criar ou excluir determinado perfil, também será possível fazê-lo.
+Se possuir permissão para criar ou excluir determinado perfil, também será possível fazê-lo.
 
-Em relação à exclusão, deve-se observar que os perfis originais não podem ser excluídos.
+Em relação à exclusão, deve-se observar que os perfis originais ou com usuários associados não podem ser excluídos.
 
 ⬆️ [Voltar](#conteúdo)
 
