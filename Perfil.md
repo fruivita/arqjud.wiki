@@ -36,13 +36,13 @@ Os perfis originalmente implantados são os seguintes, ordenados hierarquicament
 
 ⚓ Menu: Administração > Perfis
 
-👮 **Permissão necessária**: Permissao: Visualizar todos
+👮 **Permissão necessária**: Perfil Visualizar todos
 
 Nesta página são listadas todos os perfis, de forma paginada, presentes na aplicação.
 
 Nela é possível:
 
-1. Pesquisar pelo nome do Perfil, seu Slug ou Poder;
+1. Pesquisar;
 2. Ordenar o resultado pelas colunas ordenáveis;
 3. Exibir/Ocultar colunas;
 4. Alterar a quantidade de registros por página.
@@ -59,7 +59,7 @@ Em relação à exclusão, deve-se observar que os perfis originais ou com usuá
 
 ⚓ Menu: Administração > Perfis > Novo perfil
 
-👮 **Permissão necessária**: Perfil: Criar
+👮 **Permissão necessária**: Perfil Criar
 
 Nesta página pode-se criar um novo perfil.
 
@@ -79,7 +79,7 @@ Por fim, o último perfil cadastrado é exibido como link, se o usuário possuir
 
 ⚓ Menu: Administração > Perfis > Perfil
 
-👮 **Permissão necessária**: Perfil: Visualizar ou atualizar
+👮 **Permissão necessária**: Perfil Visualizar ou atualizar
 
 Nesta página pode-se visualizar, com maior nível de detalhes, um perfil individualmente, bem como a quais permissões ele está vinculado.
 

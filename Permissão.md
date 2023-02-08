@@ -107,13 +107,13 @@ As permissões existentes são as seguintes, agrupadas pela funcionalidade em n�
 
 ⚓ Menu: Administração > Permissões
 
-👮 **Permissão necessária**: Permissão: Visualizar todas
+👮 **Permissão necessária**: Permissão Visualizar todas
 
 Nesta página são listadas todas as permissões, de forma paginada, presentes na aplicação.
 
 Nela é possível:
 
-1. Pesquisar pelo nome da Permissão ou seu Slug;
+1. Pesquisar;
 2. Ordenar o resultado pelas colunas ordenáveis;
 3. Exibir/Ocultar colunas;
 4. Alterar a quantidade de registros por página.
@@ -126,7 +126,7 @@ Por fim, caso o usuário possua permissão para visualizar ou atualizar uma perm
 
 ⚓ Menu: Administração > Permissões > Permissão
 
-👮 **Permissão necessária**: Permissão: Visualizar ou atualizar
+👮 **Permissão necessária**: Permissão Visualizar ou atualizar
 
 Nesta página pode-se visualizar, com maior nível de detalhes, uma permissão individualmente, bem como a quais perfis ela está vinculada.
 

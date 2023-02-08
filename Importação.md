@@ -10,11 +10,11 @@
 
 ## Notas iniciais
 
-O ArqJud importa os dados corporativos (Recursos Huamanos) de uma única fonte:
+O ArqJud importa os dados corporativos (Recursos Humanos) de uma única fonte:
 
-- Arquivo em formato ```XML``` com a estrutura corporativo do órgão
+- Arquivo em formato ```XML``` com a estrutura corporativa do órgão
 
-A aplicação, portanto, não acessa diretamente os dados em sua fonte geradora. Cabe ao órgão fornecê-los no no formato apropriado.
+A aplicação, portanto, não acessa diretamente os dados em sua fonte geradora. Cabe ao órgão fornecê-los no formato apropriado.
 
 O arquivo com a estrutura corporativa é utilizado para refazer permissionamentos de maneira automatizada, bem como manter atualizada a base de usuários, visto que não é possível cadastrá-los diretamente na aplicação.
 
@@ -40,11 +40,11 @@ Para propósitos bem específicos, por meio da importação forçada de dados, �
 
 ⚓ Menu: Administração > Importar dados
 
-👮 **Permissão necessária**: Permissao: Importação criar
+👮 **Permissão necessária**: Importação criar
 
 Inicialmente cumpre destacar que a importação forçada de dados é desnecessária na maioria esmagadora dos casos, visto que os dados são importados diariamente. Contudo, para atender necessidades específicas, a funcionalidade está disponível para ser utilizada com prudência.
 
-Tendo em vista que a importação é uma operação custosa, ela será escalonada para execução futura. Portanto, os dados podem levar alguns minutos para serem atualizados.
+Deve observar ainda que por se tratar de operação custosa, a importação não é executada imediatamente, mas sim agendada para execução futura. Portanto, os dados podem levar alguns minutos para serem atualizados.
 
 ⬆️ [Voltar](#conteúdo)
 

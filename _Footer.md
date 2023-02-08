@@ -1,6 +1,7 @@
 # Menu
 
 [Home](Home) 🔹
-[Importação](Importação) 🔹
 [Perfil](Perfil) 🔹
-[Permissão](Permissão)
+[Permissão](Permissão) 🔹
+[Lotação](Lotação) 🔹
+[Importação](Importação)
