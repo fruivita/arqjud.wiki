@@ -26,7 +26,6 @@ As permissões existentes são as seguintes, agrupadas pela funcionalidade em n�
 | Importação | Criar | Permissão para solicitar a importação forçada de dados |
 | Log | Visualizar todos | Permissão para visualizar todos os arquivos de log da aplicação |
 | Log | Visualizar | Permissão para visualizar em detalhes os arquivos de log da aplicação |
-| Log | Excluir | Permissão para excluir os arquivos de log da aplicação |
 | Atividade | Visualizar todas | Permissão para visualizar todos os registros de atividade e/ou uso da aplicação |
 | Atividade | Visualizar | Permissão para visualizar em detalhes os registros de atividade e/ou uso da aplicação |
 | Atividade | Excluir | Permissão para excluir os registros de atividade e/ou uso da aplicação |
