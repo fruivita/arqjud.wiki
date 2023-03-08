@@ -4,4 +4,5 @@
 [Perfil](Perfil) 🔹
 [Permissão](Permissão) 🔹
 [Lotação](Lotação) 🔹
-[Importação](Importação)
+[Importação](Importação) 🔹
+[Logs](Logs)
