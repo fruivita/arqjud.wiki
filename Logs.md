@@ -4,7 +4,8 @@
 2. [Páginas](#páginas)
 
    1. [Logs de funcionamento](#logs-de-funcionamento)
-   2. [Log individual](#log-individual)
+   2. [Log de funcionamento individual](#log-de-funcinamento-individual)
+   3. [Logs de atividade](#logs-de-atividade)
 
 ## Notas iniciais
 
@@ -36,7 +37,7 @@ Caso o usuário possua permissão uma permissão adicional (Log Visualizar), ser
 
 ⬆️ [Voltar](#conteúdo)
 
-### Log individual
+### Log de funcionamento individual
 
 ⚓ Menu: Administração > Logs de funcionamento > Log
 
@@ -48,5 +49,11 @@ Nela é possível:
 
 1. Alterar a quantidade de registros por página;
 2. Fazer o download do arquivo de log.
+
+⬆️ [Voltar](#conteúdo)
+
+### Logs de atividade
+
+Em construção!
 
 ⬆️ [Voltar](#conteúdo)
