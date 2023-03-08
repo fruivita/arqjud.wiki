@@ -4,7 +4,7 @@
 2. [Páginas](#páginas)
 
    1. [Logs de funcionamento](#logs-de-funcionamento)
-   2. [Log de funcionamento individual](#log-de-funcinamento-individual)
+   2. [Log de funcionamento individual](#log-de-funcionamento-individual)
    3. [Logs de atividade](#logs-de-atividade)
 
 ## Notas iniciais
